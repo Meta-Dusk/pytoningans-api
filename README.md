@@ -1,6 +1,6 @@
 # pytoningans-api
 
-Automated mirror of the **PyToNingans Modding API** (`v0.12.1`) for
+Automated mirror of the **PyToNingans Modding API** (`v0.12.2`) for
 standalone mod and modpack repositories.
 
 > **Note:** This repository is automatically mirrored from the `stable`
