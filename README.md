@@ -1,2 +1,14 @@
 # pytoningans-api
-Modding API for PyToNingans
+
+Automated mirror of the **PyToNingans Modding API** (`v0.12.0`) for
+standalone mod and modpack repositories.
+
+> **Note:** This repository is automatically mirrored from the `stable`
+> branch of [Meta-Dusk/PyToNingans](https://github.com/Meta-Dusk/PyToNingans).
+> Please open issues and pull requests in the main repository.
+
+## Usage with `uv`
+
+```powershell
+uv add --dev git+https://github.com/Meta-Dusk/pytoningans-api.git
+```
