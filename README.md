@@ -1,6 +1,6 @@
 # pytoningans-api
 
-Automated mirror of the **PyToNingans Modding API** (`v0.12.0`) for
+Automated mirror of the **PyToNingans Modding API** (`v0.12.1`) for
 standalone mod and modpack repositories.
 
 > **Note:** This repository is automatically mirrored from the `stable`
@@ -10,5 +10,5 @@ standalone mod and modpack repositories.
 ## Usage with `uv`
 
 ```powershell
-uv add --dev git+https://github.com/Meta-Dusk/pytoningans-api.git
+uv add --dev "pytoningans-api @ https://github.com/Meta-Dusk/pytoningans-api/archive/refs/heads/main.zip"
 ```
