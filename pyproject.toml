@@ -1,6 +1,6 @@
 [project]
 name = "pytoningans-api"
-version = "0.14.0"
+version = "0.15.0"
 description = "Standalone typing and protocol package for PyToNingans mods and modpacks."
 readme = "README.md"
 requires-python = ">=3.14"
